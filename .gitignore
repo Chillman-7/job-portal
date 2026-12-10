@@ -1,0 +1,12 @@
+.DS_Store
+*.iml
+
+backend/target/
+backend/.idea/
+backend/.settings/
+backend/.vscode/
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
